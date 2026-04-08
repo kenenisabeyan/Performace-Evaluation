@@ -39,7 +39,7 @@ A Frontend performance management system built with **Next.js 15+ App Router**, 
 
 ### 1. Clone the Repo
 ```bash
-git clone https://github.com/kenenisamekonnen/Performance-Tracker.git
+git clone https://github.com/kenenisabeyan/Performance-Tracker.git
 cd employee-evaluation
 ```
 ### 2. Install Dependencies
